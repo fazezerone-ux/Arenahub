@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Исключения моста
 dist/
 __pycache__/
@@ -10,3 +11,10 @@ ArenaHub.exe
 *.iso
 *.mp4
 *.bin
+=======
+cloudflared.exe
+dist/
+__pycache__/
+*.pyc
+ArenaHub.exe
+>>>>>>> 20db7af (Arena Hub: init 2026-12-22 22:14)
