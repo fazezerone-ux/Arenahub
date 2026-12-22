@@ -1,0 +1,12 @@
+# Исключения моста
+dist/
+__pycache__/
+*.exe
+cloudflared.exe
+ArenaHubGit.exe
+ArenaHub.exe
+# Большие бинарники
+*.zip
+*.iso
+*.mp4
+*.bin
